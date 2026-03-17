@@ -9,6 +9,9 @@
 <html>
     <body class="fade-in">
         <main>
+            <div class="scroll_button">
+                <button><p>↑</p></button>
+            </div>
         <nav>
             <div id="mobile">
                 <a href="index.html"><img src="/photos/logo16k.jpg" alt="Logo"></a>
@@ -310,6 +313,20 @@
 
         button.addEventListener("click", () => {
             nav.classList.toggle("show");
+        });
+                const scrollBtn = document.querySelector('.scroll_button');
+
+        window.addEventListener('scroll', () => {
+        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+        if (document.documentElement.scrollTop > 100) {
+            scrollBtn.style.display = 'flex';
+        } else {
+            scrollBtn.style.display = 'none';
+        }
+        });
+
+        scrollBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
         });
         </script>
     </body>
