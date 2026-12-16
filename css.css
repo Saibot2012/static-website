@@ -1126,3 +1126,13 @@ margin-top:20px;
 
 
 }
+/* Research project cards: height follows content */
+.box_project.auto{
+    height:auto;
+    padding-bottom:1px;
+}
+.box_project.auto img{
+    width:100%;
+    height:auto;
+    display:block;
+}
