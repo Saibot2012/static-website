@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 *{
     margin: 0px;
     padding:0px;
@@ -13,7 +14,7 @@ img{
 }
 body{
     min-height:600px;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-family: 'Inter', 'Trebuchet MS', Arial, sans-serif;
     background-color:  #000000;
     background-image: url('../images/wood3.avif');
     background-size: contain;
@@ -136,8 +137,7 @@ section{
     padding:20px;
     font-size:25px;
     border: 2px solid white;
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
-}
+    font-family: 'Inter', 'Trebuchet MS', Arial, sans-serif;}
 #btn a{
     color:white;
     text-decoration:none;
@@ -251,7 +251,11 @@ footer {
     align-items: center;
     
 }
-
+#oned img{
+    aspect-ratio: 1 / 1;      /* force a square */
+    object-fit: cover;        /* 1. crop to fill */
+    object-position: center;
+}
 #twod h1, #threed h1, #sixd h1{
     color:#000000;
     font-size:60px;
@@ -384,6 +388,12 @@ footer {
     height:70px;
     width:90%;
 }
+.dart img{
+    margin-top:3em;
+    padding-bottom:10px;
+    height:70px;
+    width:90%;
+}
 .cisco img{
     width:25%;
 }
@@ -473,15 +483,22 @@ footer {
 .box_project{
     background-color: white;
     width: 700px;
-    height:920px;
+    max-width: 100%;
     margin-left:auto;
     margin-right:auto;
     margin-top:7em;
-    
+    padding-bottom:1px;
+}
+.box_project img{
+    display:block;
+    max-width:100%;
+    height:auto;
+    margin-left:auto;
+    margin-right:auto;
 }
 .box_project h1{
     font-size:30px;
-    font-family:sans-serif;
+    font-family: 'Inter', Arial, sans-serif;
     margin-top:30px;
     margin-left:20px;
 }
@@ -498,17 +515,12 @@ footer {
 }
 #calc img{
     width:450px;
-    height:700px;
+    height: auto;
     display: block;
     margin-left: auto;
     margin-right: auto;
 }
-.doodle{
-    height:700px;
-}
-.emma{
-    height:800px;
-}
+
 .emma h1{
     margin-top:2em;
 }
@@ -517,9 +529,7 @@ footer {
     font-size:30px;
     text-align: center;
 }
-#tools{
-    height:80px;
-}
+
 
 .tools_used{
     text-align: center;
