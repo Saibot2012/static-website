@@ -70,7 +70,7 @@ nav a{
     padding: 10px 35px;
     color: white;
     text-decoration: none;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-family: 'Inter', 'Trebuchet MS', Arial, sans-serif;
 }
 nav a:hover{
     color:grey;
